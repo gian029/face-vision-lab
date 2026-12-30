@@ -47,6 +47,8 @@ face-vision-lab/
 │   ├── app.js
 │   ├── index.html
 │   └── styles.css
+├── tests/
+│   └── test_api.py
 ├── .gitignore
 ├── README.md
 ├── render.yaml
@@ -72,6 +74,14 @@ Si PowerShell bloquea la activación del entorno virtual, ejecuta una vez `Set-E
 Abre `http://127.0.0.1:8000` en el navegador, permite el acceso a la cámara y pulsa **Iniciar cámara**.
 
 > **Tip:** En Windows solo una aplicación puede usar la webcam a la vez. Si aparece `Could not start video source`, cierra la app Cámara de Windows, Zoom o Discord antes de iniciar.
+
+## Pruebas
+
+```powershell
+pytest
+```
+
+Las pruebas cubren el estado del servicio, la malla facial, los recursos estáticos y la validación de los frames enviados a `/api/detect`.
 
 ## Endpoints de la API
 
